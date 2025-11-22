@@ -1,0 +1,505 @@
+/* Reset y configuracion general */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Variables de colores para QUIMEDSA */
+:root {
+    --color-primary: #0066cc;
+    --color-secondary: #003d7a;
+    --color-accent: #ff6600;
+    --color-dark: #1a1a1a;
+    --color-light: #f8f9fa;
+    --color-white: #ffffff;
+    --color-gray: #6c757d;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--color-dark);
+    line-height: 1.6;
+}
+
+/* Estilos del Header y Navegacion */
+.navbar-custom {
+    background-color: var(--color-white);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    padding: 1rem 0;
+}
+
+.navbar-brand img {
+    height: 50px;
+}
+
+.navbar-nav .nav-link {
+    color: var(--color-dark);
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--color-primary);
+}
+
+.navbar-nav .nav-link.active {
+    color: var(--color-primary);
+    font-weight: 600;
+}
+
+.btn-cotizar {
+    background-color: var(--color-accent);
+    color: var(--color-white);
+    border-radius: 25px;
+    padding: 0.5rem 1.5rem;
+    margin-left: 1rem;
+}
+
+.btn-cotizar:hover {
+    background-color: #ff8533;
+    color: var(--color-white);
+}
+
+/* Seccion Hero */
+.hero-section {
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+    color: var(--color-white);
+    padding: 5rem 0;
+}
+
+.hero-section h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+}
+
+.hero-section .lead {
+    font-size: 1.3rem;
+    margin-bottom: 2rem;
+}
+
+.hero-section .btn {
+    margin-right: 1rem;
+    margin-bottom: 1rem;
+}
+
+/* Seccion Categorias */
+.categorias-section {
+    padding: 5rem 0;
+    background-color: var(--color-light);
+}
+
+.categorias-section h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 3rem;
+    color: var(--color-secondary);
+}
+
+.categoria-card {
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    margin-bottom: 2rem;
+}
+
+.categoria-card:hover {
+    transform: translateY(-10px);
+}
+
+.categoria-card .card-body {
+    padding: 2rem;
+}
+
+.categoria-card .card-title {
+    font-size: 1.8rem;
+    color: var(--color-secondary);
+    margin-bottom: 1rem;
+}
+
+/* Seccion Ventajas */
+.ventajas-section {
+    padding: 5rem 0;
+}
+
+.ventajas-section h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 3rem;
+    color: var(--color-secondary);
+}
+
+.ventaja-item {
+    text-align: center;
+    padding: 2rem;
+}
+
+.ventaja-item h4 {
+    color: var(--color-primary);
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+/* Seccion Page Title */
+.page-title-section {
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+    color: var(--color-white);
+    padding: 4rem 0;
+    text-align: center;
+}
+
+.page-title-section h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.page-title-section .lead {
+    font-size: 1.2rem;
+}
+
+/* Seccion Historia */
+.historia-section {
+    padding: 5rem 0;
+}
+
+.historia-section h2 {
+    font-size: 2.5rem;
+    color: var(--color-secondary);
+    margin-bottom: 1.5rem;
+}
+
+.historia-section p {
+    font-size: 1.1rem;
+    color: var(--color-gray);
+    margin-bottom: 1rem;
+}
+
+/* Seccion Mision y Vision */
+.mision-vision-section {
+    padding: 5rem 0;
+    background-color: var(--color-light);
+}
+
+.mision-card,
+.vision-card {
+    background-color: var(--color-white);
+    padding: 2.5rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    height: 100%;
+}
+
+.mision-card h3,
+.vision-card h3 {
+    color: var(--color-primary);
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Seccion Valores */
+.valores-section {
+    padding: 5rem 0;
+}
+
+.valores-section h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 3rem;
+    color: var(--color-secondary);
+}
+
+.valor-item {
+    text-align: center;
+    padding: 2rem;
+    background-color: var(--color-light);
+    border-radius: 10px;
+    margin-bottom: 1rem;
+}
+
+.valor-item h4 {
+    color: var(--color-primary);
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+}
+
+/* Seccion Productos */
+.productos-section {
+    padding: 5rem 0;
+}
+
+.equipos-section {
+    background-color: var(--color-light);
+}
+
+.categoria-titulo {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 3rem;
+    color: var(--color-secondary);
+    text-align: center;
+}
+
+.producto-card {
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    margin-bottom: 2rem;
+    height: 100%;
+}
+
+.producto-card:hover {
+    transform: translateY(-10px);
+}
+
+.producto-card .card-body {
+    padding: 1.5rem;
+}
+
+.producto-card .card-title {
+    font-size: 1.3rem;
+    color: var(--color-secondary);
+    margin-bottom: 1rem;
+}
+
+.producto-card .card-text {
+    color: var(--color-gray);
+    font-size: 0.95rem;
+}
+
+.producto-specs {
+    background-color: var(--color-light);
+    padding: 0.5rem;
+    border-radius: 5px;
+    font-size: 0.85rem;
+    color: var(--color-dark);
+    margin-bottom: 1rem;
+}
+
+/* Seccion Contacto */
+.contacto-section {
+    padding: 5rem 0;
+}
+
+.contacto-form {
+    background-color: var(--color-light);
+    padding: 2rem;
+    border-radius: 10px;
+}
+
+.contacto-form .form-label {
+    font-weight: 600;
+    color: var(--color-dark);
+}
+
+.contacto-form .form-control {
+    border: 2px solid #dee2e6;
+    border-radius: 5px;
+    padding: 0.75rem;
+}
+
+.contacto-form .form-control:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 0.2rem rgba(0, 102, 204, 0.25);
+}
+
+.info-contacto {
+    padding: 2rem;
+}
+
+.info-item {
+    margin-bottom: 2rem;
+}
+
+.info-item h4 {
+    color: var(--color-primary);
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.info-item p {
+    color: var(--color-gray);
+    margin-bottom: 0.3rem;
+}
+
+.mapa-placeholder {
+    margin-top: 2rem;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Seccion Cotizacion */
+.cotizacion-section {
+    padding: 5rem 0;
+}
+
+.cotizacion-form-card {
+    background-color: var(--color-light);
+    padding: 3rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    margin-bottom: 3rem;
+}
+
+.cotizacion-form-card h2 {
+    color: var(--color-secondary);
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.cotizacion-form .form-label {
+    font-weight: 600;
+    color: var(--color-dark);
+}
+
+.cotizacion-form .form-control,
+.cotizacion-form .form-select {
+    border: 2px solid #dee2e6;
+    border-radius: 5px;
+    padding: 0.75rem;
+}
+
+.cotizacion-form .form-control:focus,
+.cotizacion-form .form-select:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 0.2rem rgba(0, 102, 204, 0.25);
+}
+
+.info-adicional {
+    background-color: var(--color-white);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.info-adicional h3 {
+    color: var(--color-secondary);
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.beneficio-item {
+    text-align: center;
+    padding: 1.5rem;
+}
+
+.beneficio-item h5 {
+    color: var(--color-primary);
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.beneficio-item p {
+    color: var(--color-gray);
+    font-size: 0.9rem;
+}
+
+/* Botones personalizados */
+.btn-primary {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+    padding: 0.75rem 2rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: var(--color-secondary);
+    border-color: var(--color-secondary);
+}
+
+.btn-outline-primary {
+    color: var(--color-primary);
+    border-color: var(--color-primary);
+    padding: 0.75rem 2rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+    color: var(--color-white);
+}
+
+/* Footer */
+footer {
+    background-color: var(--color-secondary);
+    color: var(--color-white);
+    padding: 3rem 0 1rem;
+    margin-top: 4rem;
+}
+
+footer h5 {
+    font-size: 1.3rem;
+    margin-bottom: 1.5rem;
+    font-weight: bold;
+}
+
+footer p {
+    margin-bottom: 0.5rem;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 0.5rem;
+}
+
+.footer-links a {
+    color: var(--color-white);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--color-accent);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+
+    .hero-section .lead {
+        font-size: 1rem;
+    }
+
+    .page-title-section h1 {
+        font-size: 2rem;
+    }
+
+    .categorias-section h2,
+    .ventajas-section h2,
+    .valores-section h2,
+    .categoria-titulo {
+        font-size: 1.8rem;
+    }
+
+    .btn-cotizar {
+        margin-left: 0;
+        margin-top: 0.5rem;
+    }
+
+    .cotizacion-form-card {
+        padding: 1.5rem;
+    }
+}
